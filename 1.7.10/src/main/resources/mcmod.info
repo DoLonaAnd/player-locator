@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "playerlocator",
+    "name": "Player Locator",
+    "description": "ほかのプレイヤーの向き・距離・高さ・ディメンションを画面右上に表示（コストなし）。Lキーで表示のオン・オフ。サーバーと全員に必要。",
+    "version": "1.0.0",
+    "mcversion": "1.7.10",
+    "authorList": [
+      "Claude"
+    ]
+  }
+]
